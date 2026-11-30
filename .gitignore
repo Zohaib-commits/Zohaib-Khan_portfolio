@@ -24,3 +24,6 @@ build/
 
 # Local media / showcase assets (kept out of the repo)
 showcase_video/
+
+# Local backup from redesign
+_backup_before_redesign/
